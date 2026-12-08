@@ -37,7 +37,7 @@
 
 What happens when a tiny space worm develops an appetite for entire planets?
 
-**COSMIC WORM** is a 2D arcade game where you control a cosmic worm travelling through space, devouring planets, growing longer, and dodging dangerous asteroids.
+**COSMIC WORM** is a game where you control a cosmic worm travelling through space, devouring planets, growing longer, and dodging dangerous asteroids.
 
 Eat planets. Grow bigger. Avoid collisions. Survive as long as you can!
 
